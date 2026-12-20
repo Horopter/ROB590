@@ -1,5 +1,21 @@
 # ROB590 – Surgical Video Dataloaders
 
+## Versions
+
+This is the canonical ROB590 repository. Later copies are stored as versions:
+
+| Version | Branch | Tag | Source | What it contains |
+|---|---|---|---|---|
+| 1.0 | `main` | `v1.0` | `ROB590` `main` | April 2026 dataloaders, tests, and YouTube annotator |
+| 1.1 | `Update_September` | `v1.1` | `ROB590` `Update_September` | Same code as 1.0, plus the Corso spreadsheet and project PDFs |
+| 1.2 | `version/1.2-local-backup` | `v1.2` | `ROB590-local-backup` | November 2026 snapshot with the annotated draft, Cholec80 workbook, and external reference copy |
+
+```sh
+git checkout v1.1
+```
+
+See `VERSIONS.md` for the comparison notes.
+
 Production-ready data loaders for surgical video datasets, built with OOP inheritance.
 
 **Datasets:** AVOS, Cholec80-CVS, CholecSeg8k, CholecTrack20, CholecT50
